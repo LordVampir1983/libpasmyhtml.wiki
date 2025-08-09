@@ -294,7 +294,7 @@ end;
 
 ### Parse
 
-Parse html document. Function return [TTagNode](https://github.com/isemenkov/libpasmyhtml/TTagNode) object.
+Parse html document. Function return [TTagNode](https://github.com/LordVampir1983/libpasmyhtml/TTagNode) object.
 
 ```pascal
 function Parse (AHTML : string; AParseFrom : TDocumentParseFrom =
