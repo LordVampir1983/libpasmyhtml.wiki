@@ -35,7 +35,7 @@ Get the sources and add the *source* directory to the project search path. For F
 
 ### Usage
 
-Clone the repository `git clone https://github.com/isemenkov/libpasmyhtml`.
+Clone the repository `git clone https://github.com/LordVampir1983/libpasmyhtml`.
 
 Add the unit you want to use to the `uses` clause.
 
